@@ -1,0 +1,449 @@
+/* Hoja de estilos */
+
+
+/* Reset/Normalize */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variables con los colores y la fuente que uso en todo el proyecto */
+:root {
+    --color-principal: #2563eb;
+    --color-oscuro: #1e3a5f;
+    --color-secundario:#1a0e4a;
+    --color-fondo: #f5f5f5;
+    --color-texto: #333333;
+    --color-texto-claro: #666666;
+    --color-blanco: #ffffff;
+    --fuente: Arial, sans-serif;
+}
+
+body {
+    font-family: var(--fuente);
+    color: var(--color-texto);
+    background-color: var(--color-blanco);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Para que los links no tengan subrayado por defecto */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* Clase para centrar el contenido y que no quede pegado a los bordes */
+.contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* Botones */
+.boton {
+    display: inline-block;
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    padding: 10px 24px;
+    border-radius: 5px;
+    font-size: 15px;
+    border: 2px solid var(--color-principal);
+    cursor: pointer;
+    margin-top: 10px;
+    margin-right: 8px;
+}
+
+.boton:hover {
+    background-color: var(--color-oscuro);
+    border-color: var(--color-oscuro);
+}
+
+/* Boton con solo borde, sin fondo */
+.boton-borde {
+    background-color: transparent;
+    color: var(--color-principal);
+}
+
+.boton-borde:hover {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+
+/* Header */
+header {
+    background-color: var(--color-oscuro);
+    color: var(--color-blanco);
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    /* Flexbox para poner el título a la izquierda y el menu a la derecha */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.logo h1 {
+    font-size: 20px;
+    color: var(--color-blanco);
+}
+
+.logo p {
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+/* Navegacion con flexbox */
+nav ul {
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: var(--color-blanco);
+    font-size: 15px;
+}
+
+nav ul li a:hover {
+    color: var(--color-principal);
+}
+
+
+/* Sección Hero */
+.hero {
+    background-color: var(--color-secundario);
+    background-image: linear-gradient(rgba(26, 14, 74, 0.50), rgba(26, 14, 74, 0.50)), url(/images/background_hero.jpg);
+    background-size: cover;
+    background-position: center;
+    color: var(--color-blanco);
+    padding: 80px 30px;
+    text-align: center;
+}
+
+.hero-contenido h2 {
+    font-size: 40px;
+    color: var(--color-blanco);
+    margin-bottom: 15px;
+}
+
+.hero-contenido p {
+    font-size: 18px;
+    color: #cccccc;
+    margin-bottom: 20px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* Secciones generales */
+section {
+    padding: 60px 0;
+}
+
+section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: var(--color-oscuro);
+}
+
+section p {
+    color: var(--color-texto-claro);
+    margin-bottom: 15px;
+}
+
+/* Sección gris (usada para alternar) */
+.seccion-gris {
+    background-color: var(--color-fondo);
+}
+
+
+/* Sobre mí*/
+/* flexbox para poner la foto al lado del texto */
+.sobre-mi-contenido {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.foto-perfil {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+    border: 3px solid var(--color-principal);
+}
+
+.texto-sobre-mi p {
+    margin-bottom: 12px;
+}
+
+/* Tabla de datos personales */
+.tabla-datos {
+    margin: 20px 0;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.tabla-datos td {
+    padding: 6px 10px;
+    border-bottom: 1px solid #dddddd;
+    font-size: 14px;
+}
+
+.tabla-datos td:first-child {
+    width: 140px;
+    color: var(--color-texto);
+}
+
+.tabla-datos td:last-child {
+    color: var(--color-texto-claro);
+}
+
+
+/* Portfolio */
+/* Grid con 2 columnas para mostrar los proyectos del mismo */
+.grid-proyectos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.tarjeta-proyecto {
+    background-color: var(--color-blanco);
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tarjeta-proyecto:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.img-proyecto {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    background-color: #cccccc;
+}
+
+.info-proyecto {
+    padding: 16px;
+}
+
+.info-proyecto h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+    color: var(--color-oscuro);
+}
+
+.info-proyecto p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.info-proyecto a {
+    color: var(--color-principal);
+    font-size: 14px;
+}
+
+.info-proyecto a:hover {
+    text-decoration: underline;
+}
+
+
+/* Habilidades */
+/* Grid para mostrar las habilidades */
+.grid-habilidades {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.grupo-habilidad {
+    background-color: var(--color-fondo);
+    border-left: 4px solid var(--color-principal);
+    padding: 16px;
+    border-radius: 4px;
+}
+
+.grupo-habilidad h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: var(--color-oscuro);
+}
+
+.grupo-habilidad ul {
+    list-style: disc;
+    padding-left: 18px;
+}
+
+.grupo-habilidad ul li {
+    font-size: 14px;
+    color: var(--color-texto-claro);
+    margin-bottom: 5px;
+}
+
+
+/* Formulario  */
+.formulario {
+    max-width: 650px;
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Fila con 2 campos */
+.fila-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo label {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--color-texto);
+}
+
+.campo input,
+.campo textarea {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: var(--fuente);
+    background-color: var(--color-blanco);
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: var(--color-principal);
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.formulario .boton {
+    width: fit-content;
+}
+
+
+/* Footer*/
+footer {
+    background-color: var(--color-oscuro);
+    color: #aaaaaa;
+    padding: 25px 0;
+    font-size: 14px;
+}
+
+/* Alinear footer */
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    color: #aaaaaa;
+}
+
+.redes-sociales {
+    display: flex;
+    gap: 20px;
+}
+
+.redes-sociales a {
+    color: #aaaaaa;
+}
+
+.redes-sociales a:hover {
+    color: var(--color-blanco);
+}
+
+
+/* Diseño Responsive */
+/* Para tablets */
+@media (max-width: 900px) {
+    .grid-habilidades {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-contenido h2 {
+        font-size: 30px;
+    }
+}
+
+/* Para moviles */
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .sobre-mi-contenido {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .grid-proyectos {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-habilidades {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .fila-form {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .hero-contenido h2 {
+        font-size: 24px;
+    }
+}
+
+/* Para moviles pequeños */
+@media (max-width: 400px) {
+    .grid-habilidades {
+        grid-template-columns: 1fr;
+    }
+}

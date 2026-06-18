@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de David García, estudiante de ASIR">
+    <meta name="author" content="David García">
+    <meta name="keywords" content="ASIR, portfolio, redes, IT, David García">
+    <title>David García - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header y menú de navegación -->
+    <header>
+        <div class="logo">
+            <h1>David García</h1>
+            <p>Estudiante de ASIR y Ciberseguridad</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Sección principal, "Sección Hero" -->
+        <section class="hero" id="inicio">
+            <div class="hero-contenido">
+                <h2>David García Subirá</h2>
+                <p>Estudiante de ASIR con experiencia en soporte técnico IT y seguridad.</p>
+                <a href="#contacto" class="boton">Contactar</a>
+                <a href="#portfolio" class="boton boton-borde">Ver proyectos</a>
+            </div>
+        </section>
+
+        <!-- Sobre mí -->
+        <section id="sobre-mi">
+            <div class="contenedor">
+                <h2>Sobre mí</h2>
+
+                <div class="sobre-mi-contenido">
+                    <!-- La foto es bastante antigua, pero no tengo disponible una más actual en estos momentos -->
+                    <img src="images/foto_perfil.jpg" alt="Foto de David García" class="foto-perfil">
+
+                    <div class="texto-sobre-mi">
+                        <p>
+                            Hola! Soy <strong>David García Subirá</strong> y soy estudiante de primer año de ASIR 
+                            <i>(Administración de Sistemas Informáticos en Red)</i> así como un master en Ciberseguridad.
+                        </p>
+                        <p>
+                            Actualmente trabajo como técnico de sistemas de seguridad y redes en seguridad privada, pero antes trabajé como responsable del equipo de soporte técnico en HP, donde aprendí bastante sobre hardware y resolución de problemas técnicos.
+                        </p>
+                        <p>
+                            Me gustan las redes y los sistemas, y estoy aprendiendo mucho en las formaciones mencionadas anteriormente, ya que considero que pueden complementar bastante con mi experiencia previa y actual.
+                        </p>
+
+                        <!-- Tabla resumen sobre mí -->
+                        <table class="tabla-datos">
+                            <tr>
+                                <td><strong>Formación:</strong></td>
+                                <td>ASIR - 1º año</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Experiencia:</strong></td>
+                                <td>Responsable del soporte técnico HP, Técnico en seguridad privada</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ubicación:</strong></td>
+                                <td>Toledo, Castilla La Mancha</td>
+                            </tr>
+                        </table>
+
+                        <a href="images/CV.pdf" class="boton" download>Descargar CV</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Debido a que no tengo proyectos para poner, ya que aprovechando el curso y el master he hecho algunas cosas en mi trabajo actual pero por privacidad de datos no puedo colocarlo, indico algunas cosas inventidas (disculpas por el frikismo) -->
+        <section id="portfolio" class="seccion-gris">
+            <div class="contenedor">
+                <h2>Portfolio</h2>
+                <p>Algunos proyectos que he realizado:</p>
+
+                <!-- Los proyectos se muestran en grid -->
+                <div class="grid-proyectos">
+
+                    <!-- Proyecto 1 -->
+                    <article class="tarjeta-proyecto">
+                        <img src="images/deathstar.jpg" alt="Destrucción de la Estrella de la Muerte" class="img-proyecto">
+                        <div class="info-proyecto">
+                            <h3>Destrucción de la Estrella de la Muerte</h3>
+                            <p>Junto a mis compañeros de la Alianza Rebelde, conseguimos detonar el reactor principal, destruyendo así la Estrella de la Muerte.</p>
+                            <a href="https://www.youtube.com/watch?v=vvCi_yiTikg" target="_blank">Ver proyecto</a>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 2 -->
+                    <article class="tarjeta-proyecto">
+                        <img src="images/anillo_unico.jpg" alt="Destrucción del Anillo Único" class="img-proyecto">
+                        <div class="info-proyecto">
+                            <h3>Liberar la Tierra Media</h3>
+                            <p>Arrojar el Anillo Único al Monte del Destino, salvando así la Tierra Media.</p>
+                            <a href="https://youtu.be/0wgkg3-bMEA?si=TcdJQtJqHaDoDo5V" target="_blank">Ver proyecto</a>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 3 -->
+                    <article class="tarjeta-proyecto">
+                        <img src="images/batman.jpg" alt="Batman" class="img-proyecto">
+                        <div class="info-proyecto">
+                            <h3>Salvar Gotham</h3>
+                            <p>Proteger la Ley Dent, asumiendo la culpa por los asesinatos de éste, para así proteger la ciudad.</p>
+                            <a href="https://youtu.be/FpkZi262Wi4?si=uXOHL92Qfsf9vb8S" target="_blank">Ver proyecto</a>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 4 (se me han acabado las ideas sin hacer posibles spoilers de otras sagas)-->
+                    <article class="tarjeta-proyecto">
+                        <img src="images/portfolio.jpg" alt="Vista del portfolio web en el navegador" class="img-proyecto">
+                        <div class="info-proyecto">
+                            <h3>Este portfolio</h3>
+                            <p>Diseñé y desarrollé este portfolio con HTML y CSS para el proyecto del Master en Ciberseguridad.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades tecnicas -->
+        <section id="habilidades">
+            <div class="contenedor">
+                <h2>Habilidades</h2>
+
+                <div class="grid-habilidades">
+
+                    <div class="grupo-habilidad">
+                        <h3>Sistemas</h3>
+                        <ul>
+                            <li>Linux (Debian, Ubuntu)</li>
+                            <li>Windows 10/11</li>
+                            <li>VirtualBox</li>
+                        </ul>
+                    </div>
+
+                    <div class="grupo-habilidad">
+                        <h3>Redes</h3>
+                        <ul>
+                            <li>TCP/IP</li>
+                            <li>DNS y DHCP</li>
+                            <li>Cisco Packet Tracer</li>
+                        </ul>
+                    </div>
+
+                    <div class="grupo-habilidad">
+                        <h3>Herramientas</h3>
+                        <ul>
+                            <li>Wireshark</li>
+                            <li>SSH</li>
+                            <li>mRemoteNG</li>
+                        </ul>
+                    </div>
+
+                    <div class="grupo-habilidad">
+                        <h3>Soporte técnico</h3>
+                        <ul>
+                            <li>Diagnóstico de hardware</li>
+                            <li>Reparación de equipos</li>
+                            <li>Gestión de equipos y proyectos</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulario de contacto -->
+        <section id="contacto" class="seccion-gris">
+            <div class="contenedor">
+                <h2>Contacto</h2>
+                <p>Si quieres contactar conmigo, puedes rellenar el siguiente formulario.</p>
+
+                <!-- El formulario no es funcional -->
+                <form class="formulario" action="#" method="POST">
+
+                    <div class="fila-form">
+                        <div class="campo">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+                        </div>
+
+                        <div class="campo">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="tuemail@dominio.com">
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu mensaje..."></textarea>
+                    </div>
+
+                    <button type="submit" class="boton">Enviar</button>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="contenedor footer-inner">
+            <p>&copy; 2026 David García</p>
+
+            <ul class="redes-sociales">
+                <li><a href="https://github.com/dgs7194" target="_blank">GitHub</a></li>
+                <li><a href="mailto:dgs7194@gmail.com" target="_blank">Email</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+</html>
